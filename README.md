@@ -422,11 +422,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/AlmightyDMJR/DSA-Leetcode/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/AlmightyDMJR/DSA-Leetcode/tree/master/0547-number-of-provinces) |
 | [1254-number-of-closed-islands](https://github.com/AlmightyDMJR/DSA-Leetcode/tree/master/1254-number-of-closed-islands) |
+| [2076-process-restricted-friend-requests](https://github.com/AlmightyDMJR/DSA-Leetcode/tree/master/2076-process-restricted-friend-requests) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/AlmightyDMJR/DSA-Leetcode/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Graph Theory
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/AlmightyDMJR/DSA-Leetcode/tree/master/0547-number-of-provinces) |
+| [2076-process-restricted-friend-requests](https://github.com/AlmightyDMJR/DSA-Leetcode/tree/master/2076-process-restricted-friend-requests) |
 ## Binary Indexed Tree
 |  |
 | ------- |
